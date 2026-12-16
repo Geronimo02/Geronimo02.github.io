@@ -39,7 +39,7 @@ app.get(['/cv', '/cv.html'], (_req, res) => {
 });
 
 app.get(['/landing', '/landing/'], (_req, res) => {
-  res.sendFile(path.join(__dirname, 'index.html'));
+  res.sendFile(path.join(__dirname, 'landing', 'index.html'));
 });
 
 // Serve uploaded assets in /public (e.g., /assets/aistudio/*) and static portfolio files
