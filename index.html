@@ -1,552 +1,890 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Geronimo Serratti - Desarrollador Web & Especialista en Automatización</title>
-    
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="Desarrollador web especializado en WordPress, PHP y automatizaciones con n8n y GoHighLevel. Creación de sitios web, integraciones API y flujos automatizados para optimizar tu negocio.">
-    <meta name="keywords" content="desarrollador web, WordPress, PHP, n8n, GoHighLevel, automatización, API REST, webhooks, integraciones, Tandil, Argentina">
-    <meta name="author" content="Geronimo Serratti">
-    
-    <!-- Open Graph / Social Media -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Geronimo Serratti - Desarrollador Web & Automatización">
-    <meta property="og:description" content="Especialista en desarrollo web y automatizaciones. WordPress, n8n, GoHighLevel y más.">
-    <meta property="og:image" content="./app/img/IMG_6462.jpg">
-    <meta property="og:url" content="https://geronimo02.github.io/">
-    
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Geronimo Serratti - Portfolio">
-    <meta name="twitter:description" content="Desarrollador web y especialista en automatizaciones">
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="./FOTO PERFIL .png">
-    <link rel="apple-touch-icon" sizes="180x180" href="./FOTO PERFIL .png">
-    
-    <link rel="stylesheet" href="./app/css/styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <script src="./app/js/script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geronimo Serratti — Sistemas a medida y desarrollo web</title>
+  <meta name="description" content="Diseño y desarrollo de sistemas a medida, paneles operativos, automatizaciones y productos web para negocios. Mirá casos reales y agendá una llamada directa.">
+  <meta name="theme-color" content="#0A0B0E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Geronimo Serratti — Sistemas a medida y desarrollo web">
+  <meta property="og:description" content="Sistemas a medida, paneles de gestión, automatizaciones y experiencias web con casos reales y agenda online.">
+  <meta property="og:image" content="/assets/aistudio/image_3d17dcfc.png">
+  <link rel="icon" type="image/png" href="/assets/aistudio/image_3d17dcfc.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/app/css/studio.css">
+  <link rel="stylesheet" href="/app/css/booking-calendar.css">
 </head>
 <body>
-    <div class="container">
-        <aside class="sidebar">
-            <img src="./FOTO PERFIL .png" alt="Foto de perfil de Geronimo Serratti" class="profile-img">
-            <h1>GERONIMO SERRATTI</h1>
-            
-            <div class="contact-info">
-                <div><i class="fas fa-map-marker-alt" aria-hidden="true"></i><span>Tandil</span></div>
-                <div><i class="fas fa-envelope" aria-hidden="true"></i><span>serrattigeronimo1@gmail.com</span></div>
-                <div><i class="fab fa-linkedin" aria-hidden="true"></i><a href="https://www.linkedin.com/in/geronimo-serratti-387980329/" target="_blank" aria-label="Perfil LinkedIn de Geronimo Serratti">LinkedIn</a></div>
-                <div><i class="fab fa-github" aria-hidden="true"></i><a href="https://github.com/Geronimo02" target="_blank" aria-label="Perfil GitHub de Geronimo Serratti">GitHub</a></div>
-            </div>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-            <a href="./app/files/CV_Geronimo_Serratti.pdf" download class="btn-cv" aria-label="Descargar CV en PDF">
-                <i class="fas fa-download" aria-hidden="true"></i> Descargar CV
-            </a>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="topbar__brand" href="/">Geronimo Serratti</a>
 
-            <h2>Habilidades</h2>
-            <div class="skills">
-                <span class="skill-tag">MySQL/PostgreSQL</span>
-                <span class="skill-tag">Java</span>
-                <span class="skill-tag">HTML/CSS/JS</span>
-                <span class="skill-tag">WordPress</span>
-                <span class="skill-tag">PHP</span>
-                <span class="skill-tag">POO</span>
-                <span class="skill-tag">Google Analytics</span>
-                <span class="skill-tag">n8n</span>
-                <span class="skill-tag">GoHighLevel</span>
-                <span class="skill-tag">Automatización</span>
-                <span class="skill-tag">API REST</span>
-                <span class="skill-tag">Integraciones</span>
-                <span class="skill-tag">Webhooks</span>
-            </div>
-        </aside>
+      <nav class="topbar__nav" id="siteNav" aria-label="Navegación principal">
+        <a class="topbar__link" href="#sistemas">Sistemas</a>
+        <a class="topbar__link" href="#demos">Demos</a>
+        <a class="topbar__link" href="/presentacion.html">Portfolio</a>
+        <a class="topbar__link" href="/cv.html">CV</a>
+        <a class="topbar__link" href="#proceso">Proceso</a>
+        <a class="btn btn--primary topbar__mobile-cta" href="#demo">Agendar llamada</a>
+      </nav>
 
-        <main class="main-content" id="main-content">
-            <section id="about">
-                <h2>SOBRE MI</h2>
-                <p>Desarrollador web especializado en crear soluciones tecnológicas que impulsan la autonomía y eficiencia de las empresas. Transformo procesos manuales en sistemas automatizados, diseño sitios web que generan resultados y conecto plataformas para que trabajen en conjunto sin intervención humana.</p>
-                <p>Actualmente cursando Tecnicatura en Desarrollo de Aplicaciones Informáticas, combino conocimientos técnicos con una visión orientada al negocio. Mi objetivo es liberar tiempo valioso mediante automatizaciones inteligentes, permitiendo que las empresas se enfoquen en crecer mientras la tecnología se encarga del resto.</p>
-            </section>
-
-            <section id="services">
-                <h2>SERVICIOS</h2>
-                <div class="services-grid">
-                    <div class="service-card">
-                        <div class="service-icon"><i class="fas fa-code"></i></div>
-                        <h3>Desarrollo Web</h3>
-                        <p>Sitios WordPress personalizados, responsive y optimizados para SEO. Desde landing pages hasta sitios corporativos completos.</p>
-                        <ul class="service-features">
-                            <li>WordPress & WooCommerce</li>
-                            <li>HTML5, CSS3, JavaScript</li>
-                            <li>PHP & MySQL</li>
-                            <li>Diseño responsive</li>
-                        </ul>
-                    </div>
-
-                    <div class="service-card">
-                        <div class="service-icon"><i class="fas fa-robot"></i></div>
-                        <h3>Automatización de Procesos</h3>
-                        <p>Flujos automatizados con n8n para eliminar tareas repetitivas y conectar tus herramientas de trabajo.</p>
-                        <ul class="service-features">
-                            <li>Workflows con n8n</li>
-                            <li>ETL y sincronización de datos</li>
-                            <li>Notificaciones automáticas</li>
-                            <li>Procesamiento por lotes</li>
-                        </ul>
-                    </div>
-
-                    <div class="service-card">
-                        <div class="service-icon"><i class="fas fa-plug"></i></div>
-                        <h3>Integraciones API</h3>
-                        <p>Conecta sistemas y plataformas mediante APIs REST. Webhooks, transformación de datos y sincronización en tiempo real.</p>
-                        <ul class="service-features">
-                            <li>APIs REST & GraphQL</li>
-                            <li>Webhooks bidireccionales</li>
-                            <li>Autenticación OAuth</li>
-                            <li>Documentación técnica</li>
-                        </ul>
-                    </div>
-
-                    <div class="service-card">
-                        <div class="service-icon"><i class="fas fa-chart-line"></i></div>
-                        <h3>Marketing Automation</h3>
-                        <p>Implementación y configuración de GoHighLevel para automatizar tu embudo de ventas y gestión de leads.</p>
-                        <ul class="service-features">
-                            <li>Setup completo GHL</li>
-                            <li>Funnels y pipelines</li>
-                            <li>Email & SMS campaigns</li>
-                            <li>Dashboards personalizados</li>
-                        </ul>
-                    </div>
-                </div>
-            </section>
-
-            <section id="empresa">
-                <h2>DIGITAL SOLUTIONS FP</h2>
-                <div class="empresa-card">
-                    <div class="empresa-header">
-                        <h3>Soluciones Digitales a Medida</h3>
-                        <p class="empresa-tagline">Transformamos procesos en resultados</p>
-                    </div>
-                    
-                    <p class="empresa-descripcion">Somos un equipo de 3 profesionales especializados en crear soluciones tecnológicas personalizadas para empresas que buscan optimizar sus operaciones y escalar digitalmente.</p>
-                    
-                    <div class="empresa-servicios">
-                        <div class="empresa-servicio-item">
-                            <i class="fas fa-globe"></i>
-                            <span>Páginas Web</span>
-                        </div>
-                        <div class="empresa-servicio-item">
-                            <i class="fas fa-robot"></i>
-                            <span>Bots & Automatizaciones</span>
-                        </div>
-                        <div class="empresa-servicio-item">
-                            <i class="fas fa-cogs"></i>
-                            <span>Sistemas Administrativos</span>
-                        </div>
-                    </div>
-                    
-                    <div class="empresa-links">
-                        <a href="https://linktr.ee/digitalsolutionsfp?utm_source=ig&utm_medium=social&utm_content=link_in_bio" target="_blank" class="btn-empresa" aria-label="Visitar linktree de Digital Solutions FP">
-                            <i class="fas fa-link"></i> Nuestros Enlaces
-                        </a>
-                        <a href="https://www.instagram.com/digital.solution.fp?igsh=dnEza2hudWs0NnZz" target="_blank" class="btn-empresa btn-instagram" aria-label="Seguir Digital Solutions FP en Instagram">
-                            <i class="fab fa-instagram"></i> Instagram
-                        </a>
-                        <a href="https://www.figma.com/deck/pM3QIsva1rlVdmOOxAwsJF/AI-Agent---Product-Review?node-id=1-1454&t=Tr3W5LItI8SvlFAT-1" target="_blank" class="btn-empresa btn-ai" aria-label="Abrir presentación AI en Figma">
-                            <i class="fab fa-figma" aria-hidden="true"></i> AI — Figma
-                        </a>
-                        <a href="https://www.canva.com/design/DAGX-ywCJwM/qPbJSHuvCxLUD92-p3uAFw/view#4" target="_blank" class="btn-empresa btn-ai" aria-label="Abrir diseño AI en Canva">
-                            <i class="fas fa-ghost" aria-hidden="true"></i> AI — Canva
-                        </a>
-                    </div>
-                </div>
-            </section>
-
-            <section id="selected-work" class="selected-work">
-                <div class="portfolio-section-intro">
-                    <span class="portfolio-eyebrow">Trabajo seleccionado</span>
-                    <h2>DEMOS, PRODUCTO Y DIRECCI&Oacute;N VISUAL</h2>
-                    <p>Una selecci&oacute;n de experiencias que conviven con el portfolio completo: identidad, interfaz, contenido y desarrollo llevados a una demo navegable.</p>
-                </div>
-
-                <div class="demo-showcase-grid">
-                    <a class="demo-showcase-card demo-showcase-card--wide" href="./demos/FIGLIO/" target="_blank" rel="noopener noreferrer">
-                        <div class="demo-showcase-media">
-                            <img src="./app/img/demos/figlio.webp" alt="Portada editorial de la demo FIGLIO" loading="lazy">
-                            <span class="demo-showcase-index">01</span>
-                        </div>
-                        <div class="demo-showcase-body">
-                            <span class="portfolio-eyebrow">Lujo editorial &middot; Helader&iacute;a</span>
-                            <h3>FIGLIO</h3>
-                            <p>Un sistema visual inspirado en la escultura cl&aacute;sica, con narrativa de marca, sabores y movimiento editorial.</p>
-                            <span class="demo-showcase-link">Abrir demo <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
-                        </div>
-                    </a>
-
-                    <a class="demo-showcase-card" href="./demos/malabar/" target="_blank" rel="noopener noreferrer">
-                        <div class="demo-showcase-media">
-                            <img src="./app/img/demos/malabar.webp" alt="Portada de la demo de eventos Malabar" loading="lazy">
-                            <span class="demo-showcase-index">02</span>
-                        </div>
-                        <div class="demo-showcase-body">
-                            <span class="portfolio-eyebrow">Experiencia &middot; Eventos</span>
-                            <h3>Malabar</h3>
-                            <p>Escenarios, atm&oacute;sfera y una visita digital centrada en imaginar el evento antes de reservarlo.</p>
-                            <span class="demo-showcase-link">Abrir demo <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
-                        </div>
-                    </a>
-
-                    <a class="demo-showcase-card" href="./demos/Hasta%20el%20mo%C3%B1o%20Version_Final/" target="_blank" rel="noopener noreferrer">
-                        <div class="demo-showcase-media">
-                            <img src="./app/img/demos/hasta-el-mono.webp" alt="Portada grunge de la demo Hasta el Mo&ntilde;o" loading="lazy">
-                            <span class="demo-showcase-index">03</span>
-                        </div>
-                        <div class="demo-showcase-body">
-                            <span class="portfolio-eyebrow">Gastronom&iacute;a &middot; E-commerce</span>
-                            <h3>Hasta el Mo&ntilde;o</h3>
-                            <p>Una carta interactiva con identidad punk, producto protagonista y comanda funcional.</p>
-                            <span class="demo-showcase-link">Abrir demo <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
-                        </div>
-                    </a>
-
-                    <a class="demo-showcase-card demo-showcase-card--wide" href="./demos/Paninaro/" target="_blank" rel="noopener noreferrer">
-                        <div class="demo-showcase-media">
-                            <img src="./app/img/demos/braico.webp" alt="Portada de la demo gastron&oacute;mica Braico" loading="lazy">
-                            <span class="demo-showcase-index">04</span>
-                        </div>
-                        <div class="demo-showcase-body">
-                            <span class="portfolio-eyebrow">Marca local &middot; Cat&aacute;logo</span>
-                            <h3>Braico</h3>
-                            <p>Identidad de esquina, carta navegable y una puesta de producto pensada para Tandil.</p>
-                            <span class="demo-showcase-link">Abrir demo <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
-                        </div>
-                    </a>
-                </div>
-
-                <div class="portfolio-video-heading">
-                    <div>
-                        <span class="portfolio-eyebrow">Producto en movimiento</span>
-                        <h3>Videos, interfaz y narrativa</h3>
-                    </div>
-                    <a href="https://www.instagram.com/digital.solution.fp/" target="_blank" rel="noopener noreferrer" class="portfolio-instagram-link">
-                        <i class="fab fa-instagram" aria-hidden="true"></i> Ver Instagram
-                    </a>
-                </div>
-
-                <div class="portfolio-video-grid">
-                    <article class="portfolio-video-card">
-                        <video controls playsinline preload="metadata" poster="./app/img/videos/celibrand.webp" aria-label="Preview audiovisual de Celibrand">
-                            <source src="./app/media/celibrand-preview.mp4" type="video/mp4">
-                        </video>
-                        <div class="portfolio-video-copy">
-                            <span class="portfolio-eyebrow">Ecosistema comercial</span>
-                            <h3>Celibrand</h3>
-                            <p>Del portal de clientes a la operaci&oacute;n interna del negocio.</p>
-                        </div>
-                    </article>
-                    <article class="portfolio-video-card">
-                        <video controls playsinline preload="metadata" poster="./app/img/videos/gymfly.webp" aria-label="Preview audiovisual de GymFly">
-                            <source src="./app/media/gymfly-preview.mp4" type="video/mp4">
-                        </video>
-                        <div class="portfolio-video-copy">
-                            <span class="portfolio-eyebrow">Fitness tech</span>
-                            <h3>GymFly</h3>
-                            <p>Gesti&oacute;n, rutinas y experiencia de marca en un solo producto.</p>
-                        </div>
-                    </article>
-                    <article class="portfolio-video-card">
-                        <video controls playsinline preload="metadata" poster="./app/img/videos/trabajosya.webp" aria-label="Preview audiovisual de TrabajosYa">
-                            <source src="./app/media/trabajosya-preview.mp4" type="video/mp4">
-                        </video>
-                        <div class="portfolio-video-copy">
-                            <span class="portfolio-eyebrow">Marketplace</span>
-                            <h3>TrabajosYa</h3>
-                            <p>Personas, profesionales y todo el recorrido del servicio.</p>
-                        </div>
-                    </article>
-                </div>
-            </section>
-
-            <section id="experience">
-                <h2>EXPERIENCIA LABORAL</h2>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <h3>Desarrollo de Páginas Web</h3>
-                        <br>
-                        <div class="project-grid">
-                            <div class="project-card">
-                                <img src="./app/img/logo cuchis.png" alt="Logo Cuchillería Manantial" class="project-logo">
-                                <a href="https://xn--catlogocuchilleramanantial-6ec36a.com/" target="_blank" aria-label="Abrir catálogo de Cuchillería Manantial">Cuchillería Manantial</a>
-                            </div>
-                            <div class="project-card">
-                                <img src="./app/img/celibrand.webp" alt="Logo Celibrand" class="project-logo">
-                                <a href="https://celibrand.com.ar/" target="_blank" aria-label="Abrir sitio celibrand.com.ar">celibrand.com.ar</a>
-                            </div>
-                            <div class="project-card">
-                                <img src="./app/img/che papa.webp" alt="Logo Chepapa" class="project-logo">
-                                <a href="https://chepapa.com.ar/" target="_blank" aria-label="Abrir sitio chepapa.com.ar">chepapa.com.ar</a>
-                            </div>
-                            <div class="project-card">
-                                <img src="./app/img/ana arribas.png" alt="Logo Ana Arribas" class="project-logo">
-                                <a href="https://anaarribas.com/" target="_blank" aria-label="Abrir sitio anaarribas.com">anaarribas.com</a>
-                            </div>
-                            <div class="project-card">
-                                <img src="./app/img/iniaki rossi .png" alt="Logo Iñaki Rossi" class="project-logo">
-                                <a href="https://inakirossi.com/" target="_blank" aria-label="Abrir sitio inakirossi.com">inakirossi.com</a>
-                            </div>
-                            <div class="project-card">
-                                <img src="./app/img/aran.jpeg" alt="Logo Aranramiflow" class="project-logo">
-                                <a href="https://aranramiflow.com/" target="_blank" aria-label="Abrir sitio aranramiflow.com">aranramiflow.com</a>
-                            </div>
-                            <div class="project-card">
-                                <img src="./app/img/radio .png" alt="Logo Chepapa Radio" class="project-logo">
-                                <a href="https://chepaparadio.com.ar/" target="_blank" aria-label="Abrir sitio chepaparadio.com.ar">chepaparadio.com.ar</a>
-                            </div>
-                            <div class="project-card">
-                                <img src="./app/img/ANTOJITOS LOGO.png" alt="Logo Antojitos" class="project-logo">
-                                <span class="project-status">Web en proceso</span>
-                            </div>
-                            <div class="project-card">
-                                <img src="./app/img/singluten.png" alt="Logo Sin Gluten Tandil" class="project-logo">
-                                <a href="https://singlutentandil.com/" target="_blank" aria-label="Abrir sitio singlutentandil.com">singlutentandil.com</a>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <h3>Apps</h3>
-                    <p class="apps-intro">Productos SaaS con foco en experiencia de uso, orden operativo y escalabilidad.</p>
-                    <div class="apps-grid">
-                        <article class="app-feature">
-                            <div class="app-feature-header">
-                                <img src="./app/img/tienda.png" alt="Logo Ventify by DSFP.Space" class="app-feature-logo">
-                                <div>
-                                    <h4>Ventify</h4>
-                                    <span class="app-feature-type">SaaS de Gestion con IA</span>
-                                </div>
-                            </div>
-                            <p class="app-feature-text">Se desarrollo un sistema de gestion, un SaaS moderno, minimalista e intuitivo, pensado para que puedas tener todo en un solo lugar y con ayuda de la IA.</p>
-                            <p class="app-feature-text">Todo se recorre desde una barra lateral optimizada para trabajar: en vez de menus enredados, la app se estructura por areas concretas (Ventas, Clientes, Inventario, Finanzas, Operaciones, RRHH e Integraciones) para que vos y tu equipo navegue con eficiencia y ahorre tiempo cada dia.</p>
-                            <a href="https://ventify.space" target="_blank" class="app-feature-link" aria-label="Abrir sitio ventify.space">Ver Ventify</a>
-                        </article>
-
-                        <article class="app-feature">
-                            <div class="app-feature-header">
-                                <img src="./app/img/finavo.png" alt="Logo Finavo" class="app-feature-logo">
-                                <div>
-                                    <h4>Finavo</h4>
-                                    <span class="app-feature-type">Finanzas Personales</span>
-                                </div>
-                            </div>
-                            <p class="app-feature-text">Finavo es el gestor de finanzas personales que te ayuda a organizar tus cuentas, gastos, ahorros y prestamos desde un solo lugar.</p>
-                            <p class="app-feature-text">Simple y rapido.</p>
-                            <a href="https://finavo.space" target="_blank" class="app-feature-link" aria-label="Abrir sitio finavo.space">Ver Finavo</a>
-                        </article>
-
-                        <article class="app-feature">
-                            <div class="app-feature-header">
-                                <img src="./app/img/gymAPP.jpeg" alt="Logo Gymflow" class="app-feature-logo">
-                                <div>
-                                    <h4>Gymflow</h4>
-                                    <span class="app-feature-type">Gestion para gimnasios</span>
-                                </div>
-                            </div>
-                            <p class="app-feature-text">Gymflow centraliza rutinas personalizadas, reserva de clases, asistencia por QR y seguimiento de pagos en una sola plataforma.</p>
-                            <p class="app-feature-text">Pensada para ordenar la operacion diaria y mejorar la experiencia de alumnos y staff.</p>
-                            <a href="https://gymflowapp.space/" target="_blank" class="app-feature-link" aria-label="Abrir sitio gymflowapp.space">Ver Gymflow</a>
-                        </article>
-
-                        <article class="app-feature">
-                            <div class="project-badge">En Proceso</div>
-                            <div class="app-feature-header">
-                                <img src="./app/img/orbeAPP.png" alt="Logo Orbe" class="app-feature-logo">
-                                <div>
-                                    <h4>Orbe</h4>
-                                    <span class="app-feature-type">Turnos y reservas online</span>
-                                </div>
-                            </div>
-                            <p class="app-feature-text">Orbe unifica turnos, reservas, mesas, hospedajes, clientes y pagos online dentro de una sola plataforma.</p>
-                            <p class="app-feature-text">Ideal para negocios que necesitan automatizar recordatorios, check-in y gestion operativa desde cualquier dispositivo.</p>
-                            <a href="https://orbeapp.space/" target="_blank" class="app-feature-link" aria-label="Abrir sitio orbeapp.space">Ver Orbe</a>
-                        </article>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <h3>Integraciones y Automatización</h3>
-                    <p>Implemento flujos automatizados con <strong>n8n</strong> y <strong>GoHighLevel (GHL)</strong> para optimizar procesos de marketing, captación y gestión de clientes. Diseño integraciones robustas utilizando APIs REST, webhooks y transformación de datos para conectar múltiples servicios.</p>
-                    <div class="integration-grid">
-                        <div class="integration-item">
-                            <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
-                            <span>Flujos n8n: ETL, sincronización y notificaciones</span>
-                        </div>
-                        <div class="integration-item">
-                            <i class="fa-solid fa-bolt" aria-hidden="true"></i>
-                            <span>Disparadores por webhooks (form, pago, CRM)</span>
-                        </div>
-                        <div class="integration-item">
-                            <i class="fa-solid fa-cloud-arrow-right" aria-hidden="true"></i>
-                            <span>Consumo y envío de datos vía APIs</span>
-                        </div>
-                        <div class="integration-item">
-                            <i class="fa-solid fa-gear" aria-hidden="true"></i>
-                            <span>Automatización de pipelines de leads (GHL)</span>
-                        </div>
-                        <div class="integration-item">
-                            <i class="fa-solid fa-envelope-open-text" aria-hidden="true"></i>
-                            <span>Secuencias de email / SMS dinámicas</span>
-                        </div>
-                        <div class="integration-item">
-                            <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
-                            <span>Dashboards y métricas personalizadas</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-            <section id="results">
-                <h2>RESULTADOS Y LOGROS</h2>
-                <div class="results-layout">
-                    <div class="result-hero">
-                        <span class="result-kicker">Impacto real</span>
-                        <div class="result-number">+15</div>
-                        <div class="result-label">sitios y productos digitales entregados</div>
-                        <p>WordPress, landings, webs corporativas y soluciones orientadas a negocio construidas para verse bien y resolver operaciones reales.</p>
-                    </div>
-                    <div class="result-card">
-                        <div class="result-number">40%</div>
-                        <div class="result-label">Reducción de Tiempo</div>
-                        <p>Automatizaciones que reemplazan tareas manuales repetitivas en procesos comerciales y administrativos.</p>
-                    </div>
-                    <div class="result-card">
-                        <div class="result-number">100%</div>
-                        <div class="result-label">uptime en integraciones</div>
-                        <p>APIs, webhooks y sincronizaciones montadas con monitoreo y manejo de errores proactivo.</p>
-                    </div>
-                    <div class="result-card">
-                        <div class="result-number">24/7</div>
-                        <div class="result-label">flujos ejecutando</div>
-                        <p>Workflows de n8n y automatizaciones activas para que la operación siga sin intervención manual.</p>
-                    </div>
-                </div>
-            </section>
-
-            <section id="education">
-                <h2>EDUCACIÓN</h2>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <h3>Tecnicatura en Desarrollo de Aplicaciones Informáticas</h3>
-                        <p>Universidad Nacional del Centro de la Provincia de Buenos Aires</p>
-                        <p>En curso</p>
-                    </div>
-                    <div class="timeline-item">
-                        <h3>Bachillerato en Ciencias Naturales</h3>
-                        <p>Colegio de la Sierra, Tandil</p>
-                    </div>
-                </div>
-            </section>
-
-            <section id="certifications">
-                <h2>CERTIFICACIONES Y CURSOS</h2>
-                <div class="cert-grid">
-                    <div class="cert-card">
-                        <i class="fas fa-certificate"></i>
-                        <h3>WordPress Development</h3>
-                        <p class="cert-org">Certificación profesional</p>
-                        <p class="cert-skills">Theme customization, Plugin development, WooCommerce</p>
-                    </div>
-                    <div class="cert-card">
-                        <i class="fas fa-certificate"></i>
-                        <h3>API Integration & REST</h3>
-                        <p class="cert-org">Especialización técnica</p>
-                        <p class="cert-skills">RESTful APIs, OAuth, Webhooks, JSON</p>
-                    </div>
-                    <div class="cert-card">
-                        <i class="fas fa-certificate"></i>
-                        <h3>n8n Workflow Automation</h3>
-                        <p class="cert-org">Práctica autodidacta</p>
-                        <p class="cert-skills">ETL, Data transformation, Scheduling, Error handling</p>
-                    </div>
-                    <div class="cert-card">
-                        <i class="fas fa-certificate"></i>
-                        <h3>Google Analytics</h3>
-                        <p class="cert-org">Certificación Google</p>
-                        <p class="cert-skills">Tracking, Reporting, Conversion optimization</p>
-                    </div>
-                    <div class="cert-card">
-                        <i class="fas fa-certificate"></i>
-                        <h3>GoHighLevel Platform</h3>
-                        <p class="cert-org">Formación especializada</p>
-                        <p class="cert-skills">CRM setup, Funnels, Automation campaigns</p>
-                    </div>
-                    <div class="cert-card">
-                        <i class="fas fa-certificate"></i>
-                        <h3>Database Management</h3>
-                        <p class="cert-org">Formación académica</p>
-                        <p class="cert-skills">MySQL, PostgreSQL, Query optimization</p>
-                    </div>
-                </div>
-            </section>
-        </main>
+      <div class="topbar__actions">
+        <a class="btn btn--primary btn--sm" href="#demo">Agendar llamada</a>
+        <button class="topbar__toggle" id="navToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="siteNav">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <section id="contact" class="main-content">
-        <section class="contact-shell">
-            <h2>CONTACTO</h2>
-            <p>¿Tenés un proyecto en mente? Hablemos sobre cómo puedo ayudarte a automatizar procesos, desarrollar tu sitio web o integrar tus sistemas.</p>
-            
-            <div class="contact-direct-actions">
-                <a href="mailto:serrattigeronimo1@gmail.com" class="btn-submit">
-                    <i class="fas fa-envelope"></i> Enviar email
-                </a>
+  <main id="contenido">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__content">
+            <p class="eyebrow"><strong>Sistemas a medida</strong> · Desarrollo web y producto · Tandil, Argentina</p>
+            <h1 class="hero__title">Sistemas a medida que ordenan la operación de tu negocio.</h1>
+            <p class="hero__lead">
+              Diseño y desarrollo plataformas operativas, automatizaciones y experiencias web pensadas para tu forma real de trabajar. Sin planillas sueltas, sin procesos duplicados y con control claro de cada área.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#demo">Agendar llamada de diagnóstico</a>
+              <a class="text-link" href="/presentacion.html">Ver presentación y portfolio <span aria-hidden="true">&rarr;</span></a>
             </div>
-        </section>
+
+            <div class="hero__valueprops">
+              <div>
+                <span class="hero-vp__label">01 · A medida</span>
+                <p class="hero-vp__text">Adaptado a tus reglas de negocio, sin enlatados rígidos.</p>
+              </div>
+              <div>
+                <span class="hero-vp__label">02 · Entregas reales</span>
+                <p class="hero-vp__text">Avances navegables cada semana hasta salir a producción.</p>
+              </div>
+              <div>
+                <span class="hero-vp__label">03 · Trato directo</span>
+                <p class="hero-vp__text">Hablás conmigo desde el diagnóstico hasta el despliegue.</p>
+              </div>
+            </div>
+          </div>
+
+          <figure class="hero__portrait-card">
+            <div class="hero__portrait-media">
+              <img src="/assets/aistudio/image_3d17dcfc.png" alt="Geronimo Serratti, desarrollador de sistemas a medida y producto web">
+            </div>
+            <figcaption class="hero__portrait-caption">
+              <p class="hero__portrait-name">Geronimo Serratti</p>
+              <p class="hero__portrait-role">Producto · UX · Desarrollo Full-Stack</p>
+              <p class="hero__portrait-meta">Disponible para nuevos proyectos · Remoto AR / Latam</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="metrics-strip" aria-label="Resumen de trayectoria">
+          <div>
+            <div class="metric-item__value">3 plataformas</div>
+            <p class="metric-item__label">Sistemas SaaS reales para comercios, gimnasios y reservas</p>
+          </div>
+          <div>
+            <div class="metric-item__value">9 demos en vivo</div>
+            <p class="metric-item__label">Experiencias interactivas y paneles navegables en navegador</p>
+          </div>
+          <div>
+            <div class="metric-item__value">9 marcas</div>
+            <p class="metric-item__label">Negocios acompañados en producto, diseño y código</p>
+          </div>
+          <div>
+            <div class="metric-item__value">30 min</div>
+            <p class="metric-item__label">Llamada de diagnóstico directo para bajar tu proyecto a tierra</p>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-left">
-                <p>&copy; 2025 Geronimo Serratti. Todos los derechos reservados.</p>
-                <p class="footer-location"><i class="fas fa-map-marker-alt"></i> Tandil, Buenos Aires, Argentina</p>
-            </div>
-            <div class="footer-center">
-                <div class="footer-links">
-                    <a href="#about">Sobre Mí</a>
-                    <a href="#services">Servicios</a>
-                    <a href="#experience">Proyectos</a>
-                    <a href="#selected-work">Demos &amp; videos</a>
-                    <a href="./landing/">Landing</a>
-                    <a href="./presentacion.html">Presentacion</a>
-                    <a href="#contact">Contacto</a>
-                </div>
-            </div>
-            <div class="footer-right">
-                <div class="social-links">
-                    <a href="https://www.linkedin.com/in/geronimo-serratti-387980329/" target="_blank" aria-label="LinkedIn" title="LinkedIn">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://github.com/Geronimo02" target="_blank" aria-label="GitHub" title="GitHub">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="mailto:serrattigeronimo1@gmail.com" aria-label="Email" title="Email">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                </div>
-            </div>
+    <!-- PILARES Y STACK -->
+    <section class="section section--alt" id="pilares">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__copy">
+            <p class="eyebrow">Especialidades · Arquitectura y ejecución</p>
+            <h2 class="section-title">Qué construyo y con qué herramientas</h2>
+            <p class="section-lead">
+              Trabajo en la intersección entre operación real, diseño claro y desarrollo técnico sólido para que cada sistema sirva desde el primer día.
+            </p>
+          </div>
         </div>
-    </footer>
 
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-card__num">01</span>
+            <h3 class="pillar-card__title">Sistemas operativos y paneles internos</h3>
+            <p class="pillar-card__desc">
+              Centralizamos ventas, clientes, stock, rutinas, turnos y caja en una interfaz pensada para el uso diario de tu equipo con permisos por rol.
+            </p>
+            <p class="pillar-card__stack">Arquitectura por rol · Paneles web · Bases de datos · Reportes</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-card__num">02</span>
+            <h3 class="pillar-card__title">Reservas, agenda y automatización</h3>
+            <p class="pillar-card__desc">
+              Conectamos agendas online, formularios, calendarios, pagos y notificaciones para que la información viaje sola y dejes de coordinar todo a mano.
+            </p>
+            <p class="pillar-card__stack">APIs REST · Cloudflare Workers · Google Calendar · Apps Script</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-card__num">03</span>
+            <h3 class="pillar-card__title">Sitios web, catálogos y cartas digitales</h3>
+            <p class="pillar-card__desc">
+              Experiencias comerciales rápidas y memorables con dirección visual propia, pensadas para verse impecables desde el teléfono y generar consultas o pedidos.
+            </p>
+            <p class="pillar-card__stack">UX/UI responsive · Frontend moderno · Velocidad · Conversión</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARATIVA ANTES VS DESPUÉS -->
+    <section class="section" id="comparativa">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__copy">
+            <p class="eyebrow">El cambio real · Operación diaria</p>
+            <h2 class="section-title">De operar con parches a tener un sistema propio</h2>
+            <p class="section-lead">
+              La mayoría de los negocios no necesita un software gigante: necesita dejar de perder horas entre planillas, mensajes y tareas manuales repetidas.
+            </p>
+          </div>
+        </div>
+
+        <div class="compare-grid">
+          <article class="compare-card">
+            <div class="compare-card__head">
+              <h3 class="compare-card__title">Operación fragmentada</h3>
+              <span class="compare-card__tag">Sin sistema</span>
+            </div>
+            <ul class="compare-list">
+              <li>
+                <span class="compare-list__mark" aria-hidden="true">&#10005;</span>
+                <span><strong>Planillas sueltas y duplicadas:</strong> cada persona actualiza su copia y nunca coincide el stock ni la caja.</span>
+              </li>
+              <li>
+                <span class="compare-list__mark" aria-hidden="true">&#10005;</span>
+                <span><strong>Turnos y pedidos por WhatsApp:</strong> se pierden consultas, se superponen horarios y el equipo vive respondiendo lo mismo.</span>
+              </li>
+              <li>
+                <span class="compare-list__mark" aria-hidden="true">&#10005;</span>
+                <span><strong>Cero visibilidad del día:</strong> para saber cuánto se vendió o qué falta cobrar hay que cruzar datos a mano.</span>
+              </li>
+              <li>
+                <span class="compare-list__mark" aria-hidden="true">&#10005;</span>
+                <span><strong>Dependencia operativa:</strong> si falta quien sabe cómo funciona todo, la operación se frena.</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="compare-card compare-card--good">
+            <div class="compare-card__head">
+              <h3 class="compare-card__title">Operación con sistema a medida</h3>
+              <span class="compare-card__tag">Con arquitectura clara</span>
+            </div>
+            <ul class="compare-list">
+              <li>
+                <span class="compare-list__mark" aria-hidden="true">&#10003;</span>
+                <span><strong>Una única fuente de verdad:</strong> ventas, clientes, stock, turnos y pagos conectados en tiempo real.</span>
+              </li>
+              <li>
+                <span class="compare-list__mark" aria-hidden="true">&#10003;</span>
+                <span><strong>Autogestión y flujos claros:</strong> clientes que reservan o consultan solos y equipo con roles definidos.</span>
+              </li>
+              <li>
+                <span class="compare-list__mark" aria-hidden="true">&#10003;</span>
+                <span><strong>Lectura inmediata del negocio:</strong> sabés qué pasó hoy, qué está pendiente y qué requiere atención sin armar reportes manuales.</span>
+              </li>
+              <li>
+                <span class="compare-list__mark" aria-hidden="true">&#10003;</span>
+                <span><strong>Base lista para escalar:</strong> empezamos por lo urgente y sumamos módulos nuevos a medida que crece tu empresa.</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SISTEMAS SAAS Y CASOS REALES -->
+    <section class="section section--alt" id="sistemas">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__copy">
+            <p class="eyebrow">Casos documentados · Plataformas SaaS</p>
+            <h2 class="section-title">Sistemas reales diseñados para el uso diario</h2>
+            <p class="section-lead">
+              Cada proyecto parte de modelar cómo circula la información real del negocio antes de diseñar una sola pantalla.
+            </p>
+          </div>
+          <a class="text-link" href="/presentacion.html#proyectos">Ver archivo completo <span aria-hidden="true">&rarr;</span></a>
+        </div>
+
+        <div class="cases-bento">
+          <!-- VENTIFY -->
+          <article class="case-card case-card--featured">
+            <div class="case-stage">
+              <div class="app-mockup" aria-hidden="true">
+                <div class="app-mockup__bar">
+                  <img src="/app/img/tienda.png" alt="">
+                  <span>Ventify / Operaciones</span>
+                  <small>En vivo</small>
+                </div>
+                <div class="app-mockup__ventify">
+                  <div class="app-mockup__nav">
+                    <span class="is-current">Ventas</span>
+                    <span>Clientes</span>
+                    <span>Inventario</span>
+                    <span>Finanzas</span>
+                  </div>
+                  <div class="app-mockup__workspace">
+                    <div class="app-mockup__head">
+                      <strong>Pipeline comercial</strong>
+                      <span>Vista unificada</span>
+                    </div>
+                    <div class="app-mockup__cols">
+                      <div class="app-mockup__col">
+                        <small>Nuevo</small>
+                        <div class="app-mockup__card-line"></div>
+                        <div class="app-mockup__card-line"></div>
+                      </div>
+                      <div class="app-mockup__col">
+                        <small>Seguimiento</small>
+                        <div class="app-mockup__card-line"></div>
+                        <div class="app-mockup__card-line"></div>
+                        <div class="app-mockup__card-line"></div>
+                      </div>
+                      <div class="app-mockup__col">
+                        <small>Cierre</small>
+                        <div class="app-mockup__card-line"></div>
+                        <div class="app-mockup__card-line"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="case-card__body">
+              <div>
+                <p class="case-card__meta"><strong>En producción</strong> · Sistema operativo B2B · 2024</p>
+                <h3 class="case-card__title">Ventify</h3>
+                <p class="case-card__desc">
+                  Plataforma que conecta ventas, clientes, inventario y finanzas en una sola operación sin duplicar carga entre áreas.
+                </p>
+                <ul class="saas-checklist">
+                  <li>Modelo operativo unificado entre mostrador, stock y movimientos de caja</li>
+                  <li>Permisos por rol y seguimiento comercial en tiempo real</li>
+                  <li>Automatizaciones entre módulos para evitar errores de carga manual</li>
+                </ul>
+              </div>
+              <div class="case-card__footer">
+                <span class="case-card__stack">Producto · UX · Arquitectura · Web App</span>
+                <a class="btn btn--secondary btn--sm" href="/casos/ventify.html">Leer caso completo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- GYMFLY -->
+          <article class="case-card">
+            <div class="case-stage">
+              <div class="app-mockup" aria-hidden="true">
+                <div class="app-mockup__bar">
+                  <img src="/app/img/gymAPP.jpeg" alt="">
+                  <span>Gymfly / Staff</span>
+                  <small>En vivo</small>
+                </div>
+                <div class="app-mockup__gym">
+                  <div class="app-mockup__gym-top">
+                    <div class="app-mockup__panel">
+                      <small>Próxima clase</small>
+                      <strong>Funcional</strong>
+                      <em>18:30 · Sala A</em>
+                    </div>
+                    <div class="app-mockup__qr">QR</div>
+                  </div>
+                  <div class="app-mockup__rows">
+                    <div class="app-mockup__row"><strong>Rutina asignada</strong><span>Activa</span></div>
+                    <div class="app-mockup__row"><strong>Reserva confirmada</strong><span>Hoy</span></div>
+                    <div class="app-mockup__row"><strong>Membresía</strong><span>Al día</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="case-card__body">
+              <div>
+                <p class="case-card__meta"><strong>En producción</strong> · Operación de gimnasios · 2024</p>
+                <h3 class="case-card__title">Gymfly</h3>
+                <p class="case-card__desc">
+                  Conecta la autonomía móvil del socio con la gestión diaria de entrenadores y administración.
+                </p>
+                <ul class="saas-checklist">
+                  <li>Flujos específicos para administración, entrenadores y socios</li>
+                  <li>Rutinas personalizadas, reserva de clases y check-in por QR</li>
+                  <li>Seguimiento claro de cuotas y vencimientos</li>
+                </ul>
+              </div>
+              <div class="case-card__footer">
+                <span class="case-card__stack">Mobile UX · Panel Staff · QR</span>
+                <a class="btn btn--secondary btn--sm" href="/casos/gymflow.html">Leer caso completo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ORBE -->
+          <article class="case-card">
+            <div class="case-stage">
+              <div class="app-mockup" aria-hidden="true">
+                <div class="app-mockup__bar">
+                  <img src="/app/img/orbeAPP.png" alt="">
+                  <span>Orbe / Reservas</span>
+                  <small>En proceso</small>
+                </div>
+                <div class="app-mockup__orbe">
+                  <div class="app-mockup__cal">
+                    <span>L</span><span>M</span><span class="is-today">X</span><span>J</span><span>V</span>
+                  </div>
+                  <div class="app-mockup__rows">
+                    <div class="app-mockup__row"><time>09:30</time><strong>Reserva #204</strong><span>Confirmada</span></div>
+                    <div class="app-mockup__row"><time>11:00</time><strong>Disponible</strong><span>45 min</span></div>
+                    <div class="app-mockup__row"><time>12:15</time><strong>Reserva #205</strong><span>Pagada</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="case-card__body">
+              <div>
+                <p class="case-card__meta"><strong>En proceso</strong> · Plataforma multinegocio · 2025</p>
+                <h3 class="case-card__title">Orbe</h3>
+                <p class="case-card__desc">
+                  Plataforma adaptable a distintos negocios de servicios y hospitalidad con reservas, disponibilidad, clientes y pagos en una sola operación.
+                </p>
+                <ul class="saas-checklist">
+                  <li>Arquitectura multinegocio con reglas configurables por modalidad</li>
+                  <li>Motor de disponibilidad para turnos, mesas o espacios</li>
+                  <li>Autogestión pública y panel operativo interno</li>
+                </ul>
+              </div>
+              <div class="case-card__footer">
+                <span class="case-card__stack">Multi-tenant · Agenda · Pagos</span>
+                <a class="btn btn--secondary btn--sm" href="/casos/orbe.html">Leer caso completo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEMOS INTERACTIVAS Y VIDEO -->
+    <section class="section" id="demos">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__copy">
+            <p class="eyebrow">Trabajo seleccionado · Navegable en vivo</p>
+            <h2 class="section-title">Demos interactivas e interfaces en movimiento</h2>
+            <p class="section-lead">
+              Recorré proyectos publicados directamente en el navegador o mirá previews en video de sistemas y sitios en funcionamiento.
+            </p>
+          </div>
+          <a class="text-link" href="/presentacion.html#proyectos">Ver archivo filtrable <span aria-hidden="true">&rarr;</span></a>
+        </div>
+
+        <div class="demos-grid">
+          <a class="demo-card" href="/demos/FIGLIO/index.html" target="_blank" rel="noopener noreferrer">
+            <div class="demo-card__media">
+              <img src="/app/img/demos/figlio.webp" alt="Vista previa de la experiencia web FIGLIO">
+            </div>
+            <div class="demo-card__body">
+              <div>
+                <p class="demo-card__meta">Heladería &amp; lujo editorial · Demo</p>
+                <h3 class="demo-card__title">FIGLIO — Impero del Dolce</h3>
+                <p class="demo-card__desc">Catálogo editorial, carta de sabores y narrativa visual inspirada en escultura clásica.</p>
+              </div>
+              <span class="demo-card__arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
+
+          <a class="demo-card" href="/demos/Hasta%20el%20mo%C3%B1o%20Version_Final/index.html" target="_blank" rel="noopener noreferrer">
+            <div class="demo-card__media">
+              <img src="/app/img/demos/hasta-el-mono.webp" alt="Vista previa de Hasta el Moño carta interactiva">
+            </div>
+            <div class="demo-card__body">
+              <div>
+                <p class="demo-card__meta">Gastronomía &amp; comanda · Demo</p>
+                <h3 class="demo-card__title">Hasta el Moño</h3>
+                <p class="demo-card__desc">Carta interactiva con filtros de producto, identidad ilustrada y comanda funcional.</p>
+              </div>
+              <span class="demo-card__arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
+
+          <a class="demo-card" href="/demos/Paninaro/index.html" target="_blank" rel="noopener noreferrer">
+            <div class="demo-card__media">
+              <img src="/app/img/demos/braico.webp" alt="Vista previa del sitio interactivo Paninaro Braico">
+            </div>
+            <div class="demo-card__body">
+              <div>
+                <p class="demo-card__meta">Gastronomía urbana · Demo</p>
+                <h3 class="demo-card__title">Paninaro / Braico</h3>
+                <p class="demo-card__desc">Carta navegable y puesta de producto pensada para lectura rápida en móvil.</p>
+              </div>
+              <span class="demo-card__arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
+
+          <a class="demo-card" href="https://cantina-pink.pages.dev" target="_blank" rel="noopener noreferrer">
+            <div class="demo-card__media">
+              <img src="/demos/cantina-pink/cantina-pink/public/og.png" alt="Vista previa del sitio web de Cantina Pink">
+            </div>
+            <div class="demo-card__body">
+              <div>
+                <p class="demo-card__meta">Cantina &amp; carta digital · Demo</p>
+                <h3 class="demo-card__title">Cantina Pink</h3>
+                <p class="demo-card__desc">Identidad de cantina en Astro con carta, pedido por WhatsApp y consultas de grupos.</p>
+              </div>
+              <span class="demo-card__arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
+
+          <a class="demo-card" href="https://geronimo02.github.io/demos/malabar/" target="_blank" rel="noopener noreferrer">
+            <div class="demo-card__media">
+              <img src="/app/img/demos/malabar.webp" alt="Vista previa de la demo de eventos Malabar">
+            </div>
+            <div class="demo-card__body">
+              <div>
+                <p class="demo-card__meta">Eventos &amp; experiencia · Demo</p>
+                <h3 class="demo-card__title">Malabar</h3>
+                <p class="demo-card__desc">Recorrido visual de salón, atmósfera y propuesta orientada a reservas de eventos.</p>
+              </div>
+              <span class="demo-card__arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
+
+          <a class="demo-card" href="/demos/fooster%20club/index.html" target="_blank" rel="noopener noreferrer">
+            <div class="demo-card__media">
+              <img src="/demos/fooster%20club/assets/home/hero-burger-natural.jpg" alt="Vista previa de Foster Club y su carta interactiva">
+            </div>
+            <div class="demo-card__body">
+              <div>
+                <p class="demo-card__meta">Club &amp; panel admin · Demo</p>
+                <h3 class="demo-card__title">Foster Club</h3>
+                <p class="demo-card__desc">Experiencia de carta digital conectada con su propio módulo de administración.</p>
+              </div>
+              <span class="demo-card__arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
+
+          <a class="demo-card" href="/demos/foster%20bar/index.html" target="_blank" rel="noopener noreferrer">
+            <div class="demo-card__media">
+              <img src="/demos/foster%20bar/assets/hero-burger-cocktail.webp" alt="Vista previa de Foster Burger Bar">
+            </div>
+            <div class="demo-card__body">
+              <div>
+                <p class="demo-card__meta">Bar &amp; carta nocturna · Demo</p>
+                <h3 class="demo-card__title">Foster Burger Bar</h3>
+                <p class="demo-card__desc">Sitio orientado a salón y coctelería con acceso directo a la carta digital.</p>
+              </div>
+              <span class="demo-card__arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
+
+          <a class="demo-card" href="/demos/calabaza/index.html" target="_blank" rel="noopener noreferrer">
+            <div class="demo-card__media">
+              <img src="/demos/calabaza/img/optimized/fachada-hero.jpg" alt="Vista previa de Calabaza Tandil">
+            </div>
+            <div class="demo-card__body">
+              <div>
+                <p class="demo-card__meta">Gastronomía artesanal · Demo</p>
+                <h3 class="demo-card__title">Calabaza Tandil</h3>
+                <p class="demo-card__desc">Propuesta web con catálogo visual limpio, identidad cálida y contacto directo.</p>
+              </div>
+              <span class="demo-card__arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
+
+          <a class="demo-card" href="/demos/cener%20house/index.html" target="_blank" rel="noopener noreferrer">
+            <div class="demo-card__media">
+              <img src="/demos/cener%20house/imagenes/SaveInta.com_603655295_18550700704029991_3044357272802194243_n.jpg" alt="Vista previa de Cener Restó">
+            </div>
+            <div class="demo-card__body">
+              <div>
+                <p class="demo-card__meta">Cocina y arte · Demo</p>
+                <h3 class="demo-card__title">Cener Restó</h3>
+                <p class="demo-card__desc">Landing editorial con foco en dirección visual, agenda de eventos y reservas.</p>
+              </div>
+              <span class="demo-card__arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="motion-block">
+          <div class="motion-block__head">
+            <h3 class="motion-block__title">Interfaces en movimiento</h3>
+            <p class="eyebrow eyebrow--flush">Reproducción directa · Pantalla completa disponible</p>
+          </div>
+
+          <div class="motion-grid">
+            <article class="motion-card">
+              <div class="motion-card__frame">
+                <video src="/app/media/celibrand-preview.mp4" poster="/app/img/videos/celibrand.webp" muted loop playsinline preload="metadata" controls data-auto-pause></video>
+              </div>
+              <div class="motion-card__body">
+                <div>
+                  <h4 class="motion-card__name">Celibrand</h4>
+                  <p class="motion-card__sub">Sitio comercial y catálogo</p>
+                </div>
+                <button class="motion-card__expand" type="button" data-video-src="/app/media/celibrand-preview.mp4" data-video-poster="/app/img/videos/celibrand.webp" data-video-title="Celibrand" data-video-subtitle="Sitio comercial y catálogo en movimiento">Ampliar</button>
+              </div>
+            </article>
+
+            <article class="motion-card">
+              <div class="motion-card__frame">
+                <video src="/app/media/gymfly-preview.mp4" poster="/app/img/videos/gymfly.webp" muted loop playsinline preload="metadata" controls data-auto-pause></video>
+              </div>
+              <div class="motion-card__body">
+                <div>
+                  <h4 class="motion-card__name">Gymfly</h4>
+                  <p class="motion-card__sub">App y gestión de socios</p>
+                </div>
+                <button class="motion-card__expand" type="button" data-video-src="/app/media/gymfly-preview.mp4" data-video-poster="/app/img/videos/gymfly.webp" data-video-title="Gymfly" data-video-subtitle="App y gestión de socios en movimiento">Ampliar</button>
+              </div>
+            </article>
+
+            <article class="motion-card">
+              <div class="motion-card__frame">
+                <video src="/app/media/trabajosya-preview.mp4" poster="/app/img/videos/trabajosya.webp" muted loop playsinline preload="metadata" controls data-auto-pause></video>
+              </div>
+              <div class="motion-card__body">
+                <div>
+                  <h4 class="motion-card__name">TrabajosYa</h4>
+                  <p class="motion-card__sub">Plataforma de servicios</p>
+                </div>
+                <button class="motion-card__expand" type="button" data-video-src="/app/media/trabajosya-preview.mp4" data-video-poster="/app/img/videos/trabajosya.webp" data-video-title="TrabajosYa" data-video-subtitle="Plataforma de servicios en movimiento">Ampliar</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SITIOS WEB Y MARCAS EN PRODUCCIÓN -->
+    <section class="section section--alt" id="sitios">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__copy">
+            <p class="eyebrow">Negocios reales · Experiencia comprobada</p>
+            <h2 class="section-title">Marcas y sitios web acompañados</h2>
+            <p class="section-lead">
+              Proyectos desarrollados para comercios, plataformas de servicios, marcas gastronómicas y profesionales.
+            </p>
+          </div>
+          <a class="text-link" href="/presentacion.html">Ir a presentación completa <span aria-hidden="true">&rarr;</span></a>
+        </div>
+
+        <div class="clients-grid">
+          <article class="client-tile">
+            <div class="client-tile__logo-wrap client-tile__logo-wrap--dark">
+              <img src="/app/img/celibrand.webp" alt="Logo Celibrand">
+            </div>
+            <div class="client-tile__info">
+              <h3 class="client-tile__name">Celibrand</h3>
+              <p class="client-tile__scope">Web comercial y catálogo</p>
+            </div>
+          </article>
+
+          <article class="client-tile">
+            <div class="client-tile__logo-wrap">
+              <img src="/app/img/trabajoya.png" alt="Logo TrabajosYa">
+            </div>
+            <div class="client-tile__info">
+              <h3 class="client-tile__name">TrabajosYa</h3>
+              <p class="client-tile__scope">Plataforma de servicios</p>
+            </div>
+          </article>
+
+          <article class="client-tile">
+            <div class="client-tile__logo-wrap client-tile__logo-wrap--dark">
+              <img src="/app/img/finavo.png" alt="Logo Finavo">
+            </div>
+            <div class="client-tile__info">
+              <h3 class="client-tile__name">Finavo</h3>
+              <p class="client-tile__scope">Producto y finanzas</p>
+            </div>
+          </article>
+
+          <article class="client-tile">
+            <div class="client-tile__logo-wrap client-tile__logo-wrap--dark">
+              <img src="/app/img/che%20papa.webp" alt="Logo Che Papá">
+            </div>
+            <div class="client-tile__info">
+              <h3 class="client-tile__name">Che Papá</h3>
+              <p class="client-tile__scope">Gastronomía y presencia web</p>
+            </div>
+          </article>
+
+          <article class="client-tile">
+            <div class="client-tile__logo-wrap">
+              <img src="/app/img/singluten.png" alt="Logo Sin Gluten">
+            </div>
+            <div class="client-tile__info">
+              <h3 class="client-tile__name">Sin Gluten</h3>
+              <p class="client-tile__scope">Catálogo especializado</p>
+            </div>
+          </article>
+
+          <article class="client-tile">
+            <div class="client-tile__logo-wrap">
+              <img src="/app/img/ana%20arribas.png" alt="Logo Ana Arribas">
+            </div>
+            <div class="client-tile__info">
+              <h3 class="client-tile__name">Ana Arribas</h3>
+              <p class="client-tile__scope">Identidad y sitio profesional</p>
+            </div>
+          </article>
+
+          <article class="client-tile">
+            <div class="client-tile__logo-wrap">
+              <img src="/app/img/iniaki%20rossi%20.png" alt="Logo Iñaki Rossi">
+            </div>
+            <div class="client-tile__info">
+              <h3 class="client-tile__name">Iñaki Rossi</h3>
+              <p class="client-tile__scope">Sitio personal y marca</p>
+            </div>
+          </article>
+
+          <article class="client-tile">
+            <div class="client-tile__logo-wrap client-tile__logo-wrap--dark">
+              <img src="/app/img/logo%20cuchis.png" alt="Logo Cuchis">
+            </div>
+            <div class="client-tile__info">
+              <h3 class="client-tile__name">Cuchis</h3>
+              <p class="client-tile__scope">Tienda y catálogo</p>
+            </div>
+          </article>
+
+          <article class="client-tile">
+            <div class="client-tile__logo-wrap">
+              <img src="/app/img/radio%20.png" alt="Logo Radio">
+            </div>
+            <div class="client-tile__info">
+              <h3 class="client-tile__name">Radio</h3>
+              <p class="client-tile__scope">Sitio y transmisión web</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="portfolio-bridge">
+          <div>
+            <h3 class="portfolio-bridge__title">¿Querés ver mi portfolio o mi CV completo para empresas?</h3>
+            <p class="portfolio-bridge__text">
+              Tenés la presentación comercial con el archivo filtrable de las 9 demos y también mi CV técnico listo para compartir con equipos y empresas.
+            </p>
+          </div>
+          <div class="portfolio-bridge__actions">
+            <a class="btn btn--secondary" href="/presentacion.html">Abrir portfolio completo</a>
+            <a class="text-link" href="/cv.html">Ver CV para empresas <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- METODOLOGÍA -->
+    <section class="section" id="proceso">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__copy">
+            <p class="eyebrow">Metodología · 4 etapas claras</p>
+            <h2 class="section-title">Cómo pasamos de tu operación actual a un sistema funcionando</h2>
+          </div>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-step">
+            <span class="process-step__index">01</span>
+            <h3 class="process-step__title">Diagnóstico y alcance</h3>
+            <p class="process-step__desc">Revisamos cómo trabaja tu negocio hoy, definimos prioridades y acordamos alcance, plazos y costo cerrados.</p>
+          </article>
+          <article class="process-step">
+            <span class="process-step__index">02</span>
+            <h3 class="process-step__title">Arquitectura y prototipo</h3>
+            <p class="process-step__desc">Modelamos datos, roles y pantallas clave para validar el funcionamiento antes de construir todo.</p>
+          </article>
+          <article class="process-step">
+            <span class="process-step__index">03</span>
+            <h3 class="process-step__title">Desarrollo iterativo</h3>
+            <p class="process-step__desc">Mostramos avances probables en navegador cada semana para ajustar detalles reales sin sorpresas al final.</p>
+          </article>
+          <article class="process-step">
+            <span class="process-step__index">04</span>
+            <h3 class="process-step__title">Lanzamiento y soporte</h3>
+            <p class="process-step__desc">Publicamos en producción, acompañamos el arranque de tu equipo y dejamos base sólida para futuras mejoras.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- AGENDA EN VIVO Y CONTACTO -->
+    <section class="section section--alt booking-section" id="demo">
+      <div class="container">
+        <div class="booking-layout">
+          <div>
+            <p class="eyebrow"><strong>Agenda abierta</strong> · Reunión 1 a 1 por Google Meet</p>
+            <h2 class="section-title">Agendá una llamada para tu sistema</h2>
+            <p class="section-lead">
+              Elegí el día y horario que mejor te quede. Conversamos directo sobre tu negocio y definimos el camino más práctico.
+            </p>
+
+            <ul class="booking-aside__list">
+              <li>30 minutos enfocados en tu operación actual y cuellos de botella</li>
+              <li>Te digo con honestidad si necesitás un desarrollo a medida o una solución más liviana</li>
+              <li>Salís con propuesta concreta de etapas, tiempos y presupuesto estimado</li>
+            </ul>
+
+            <div class="booking-trust">
+              <strong>Trato directo, sin intermediarios</strong>
+              Hablás directamente con quien diseña y programa tu proyecto. Sin compromisos ni ventas forzadas.
+            </div>
+
+            <div class="booking-aside__direct">
+              <span>¿Preferís escribirme primero?</span>
+              <a class="text-link" href="mailto:serrattigeronimo1@gmail.com">serrattigeronimo1@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="booking-widget" data-booking-mode="live" data-booking-api="/api/booking">
+            <div class="booking-widget__head">
+              <h3 class="booking-widget__title">Elegí fecha y horario</h3>
+              <p class="booking-widget__zone">Buenos Aires (GMT-3)</p>
+            </div>
+
+            <p class="booking-status" data-booking-status hidden role="status" aria-live="polite"></p>
+
+            <div class="booking-main">
+              <div>
+                <div class="booking-cal-nav">
+                  <h4 class="booking-month-title" data-month-title>Cargando mes…</h4>
+                  <div class="booking-month-controls">
+                    <button class="booking-nav-btn" type="button" data-prev-month aria-label="Mes anterior">&#8249;</button>
+                    <button class="booking-nav-btn" type="button" data-next-month aria-label="Mes siguiente">&#8250;</button>
+                  </div>
+                </div>
+                <div class="booking-weekdays" aria-hidden="true">
+                  <span>Do</span><span>Lu</span><span>Ma</span><span>Mi</span><span>Ju</span><span>Vi</span><span>Sá</span>
+                </div>
+                <div class="booking-days" data-calendar-days></div>
+              </div>
+
+              <div class="booking-slots-col">
+                <p class="booking-selected-day" data-selected-day>Elegí un día disponible</p>
+                <div class="booking-slots" data-time-slots></div>
+              </div>
+            </div>
+
+            <div class="booking-form" data-booking-form hidden>
+              <div class="booking-form__top">
+                <p class="booking-chosen-slot" data-chosen-slot></p>
+                <button class="booking-back" type="button" data-back-to-slots>Cambiar horario</button>
+              </div>
+              <form novalidate>
+                <input type="hidden" name="cf-turnstile-response" value="local-preview-verified">
+                <div class="booking-field">
+                  <label for="booking-name">Tu nombre</label>
+                  <input id="booking-name" name="name" type="text" required autocomplete="name" placeholder="Ej. Martín Gómez">
+                </div>
+                <div class="booking-field">
+                  <label for="booking-email">Tu email</label>
+                  <input id="booking-email" name="email" type="email" required autocomplete="email" placeholder="martin@tuempresa.com">
+                </div>
+                <div class="booking-field">
+                  <label for="booking-message">Contame brevemente qué necesitás ordenar o construir</label>
+                  <textarea id="booking-message" name="message" placeholder="Ej. Necesito un sistema para controlar stock, pedidos y caja en dos sucursales."></textarea>
+                </div>
+                <button class="booking-submit" type="submit">Confirmar llamada</button>
+              </form>
+            </div>
+
+            <div class="booking-success" data-booking-success hidden>
+              <p class="booking-success__eyebrow">Reserva confirmada</p>
+              <h4 class="booking-success__title">Listo, ya quedó agendada tu llamada.</h4>
+              <p class="booking-success__time" data-booking-success-time></p>
+              <p class="booking-success__note">Te voy a escribir a tu correo con el enlace de la reunión y cualquier detalle previo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">Geronimo Serratti</div>
+          <p class="footer__note">
+            Diseño y desarrollo de sistemas a medida, automatizaciones y sitios web para negocios reales. Tandil, Argentina · Remoto.
+          </p>
+        </div>
+
+        <div>
+          <p class="footer__col-title">Navegación</p>
+          <div class="footer__col-links">
+            <a href="#pilares">Qué construyo</a>
+            <a href="#comparativa">Antes vs. Después</a>
+            <a href="#sistemas">Sistemas SaaS</a>
+            <a href="#demos">Demos y videos</a>
+            <a href="#sitios">Marcas</a>
+            <a href="#demo">Agendar llamada</a>
+          </div>
+        </div>
+
+        <div>
+          <p class="footer__col-title">Portfolio, CV y casos</p>
+          <div class="footer__col-links">
+            <a href="/presentacion.html">Portfolio completo</a>
+            <a href="/cv.html">CV para empresas</a>
+            <a href="/casos/ventify.html">Caso Ventify</a>
+            <a href="/casos/gymflow.html">Caso Gymfly</a>
+            <a href="/casos/orbe.html">Caso Orbe</a>
+            <a href="mailto:serrattigeronimo1@gmail.com">serrattigeronimo1@gmail.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>Geronimo Serratti · Producto, UX y Desarrollo</span>
+        <span>Agenda disponible · Buenos Aires (GMT-3)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Video Lightbox -->
+  <div class="lightbox" data-lightbox hidden role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox__panel">
+      <div class="lightbox__header">
+        <div>
+          <h3 class="lightbox__title" id="lightboxTitle" data-lightbox-title>Vista previa</h3>
+          <p class="lightbox__subtitle" data-lightbox-subtitle></p>
+        </div>
+        <button class="lightbox__close" type="button" data-lightbox-close aria-label="Cerrar vista previa">&#10005;</button>
+      </div>
+      <video class="lightbox__video" data-lightbox-video controls playsinline></video>
+    </div>
+  </div>
+
+  <script src="/app/js/studio.js" defer></script>
+  <script src="/app/js/booking-calendar-live.js" defer></script>
 </body>
 </html>
